@@ -2,6 +2,7 @@ package cl.duoc.prisma3d.model;
 
 import java.util.List;
 
+/** Superclase abstracta que encapsula los datos comunes de un encargo y exige implementar su calculo de valor*/
 public abstract class Encargo {
 
     public static final int CANTIDAD_MIN = 1;

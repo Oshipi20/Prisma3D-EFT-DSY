@@ -3,6 +3,7 @@ package cl.duoc.prisma3d.model;
 import java.util.Arrays;
 import java.util.List;
 
+/** Subclase de Encargo para impresión en resina aplica herencia con extends e implementa PostProcesable*/
 public class EncargoResina extends Encargo implements PostProcesable {
 
     public static final List<String> TIPOS_RESINA = Arrays.asList("Estándar", "Resistente", "Flexible");

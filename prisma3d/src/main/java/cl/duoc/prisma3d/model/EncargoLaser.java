@@ -3,6 +3,7 @@ package cl.duoc.prisma3d.model;
 import java.util.Arrays;
 import java.util.List;
 
+/** Subclase de Encargo para corte laser, que reutiliza atributos base con super() y define su propio cálculo de valor*/
 public class EncargoLaser extends Encargo {
 
     public static final List<String> MATERIALES = Arrays.asList("MDF", "Acrílico", "Cartón", "Terciado");
