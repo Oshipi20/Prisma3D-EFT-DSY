@@ -13,7 +13,7 @@
 <?import javafx.scene.layout.VBox?>
 
 <!-- Vista principal: MVC. El controlador es PrincipalController. -->
-<BorderPane styleClass="ventana" stylesheets="@estilos.css" prefHeight="600.0" prefWidth="1180.0"
+<BorderPane styleClass="ventana" stylesheets="@estilos.css" prefHeight="600.0" prefWidth="1280.0"
             xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="cl.duoc.prisma3d.controller.PrincipalController">
     <top>
@@ -40,13 +40,14 @@
                 <Insets top="6" right="20" bottom="6" left="20"/>
             </BorderPane.margin>
             <columns>
-                <TableColumn fx:id="colCodigo" prefWidth="95.0" text="Código"/>
-                <TableColumn fx:id="colTipo" prefWidth="150.0" text="Tipo"/>
-                <TableColumn fx:id="colCliente" prefWidth="270.0" text="Cliente"/>
-                <TableColumn fx:id="colDetalle" prefWidth="270.0" text="Datos del tipo"/>
-                <TableColumn fx:id="colPostProceso" prefWidth="115.0" text="Post-proceso"/>
-                <TableColumn fx:id="colEstado" prefWidth="125.0" text="Estado"/>
-                <TableColumn fx:id="colValor" prefWidth="110.0" text="Valor"/>
+                <TableColumn fx:id="colCodigo" prefWidth="90.0" text="Código"/>
+                <TableColumn fx:id="colTipo" prefWidth="140.0" text="Tipo"/>
+                <TableColumn fx:id="colDescripcion" prefWidth="190.0" text="Descripción"/>
+                <TableColumn fx:id="colCliente" prefWidth="240.0" text="Cliente"/>
+                <TableColumn fx:id="colDetalle" prefWidth="240.0" text="Datos del tipo"/>
+                <TableColumn fx:id="colPostProceso" prefWidth="105.0" text="Post-proceso"/>
+                <TableColumn fx:id="colEstado" prefWidth="115.0" text="Estado"/>
+                <TableColumn fx:id="colValor" prefWidth="100.0" text="Valor"/>
             </columns>
         </TableView>
     </center>

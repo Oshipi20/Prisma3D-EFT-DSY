@@ -44,6 +44,7 @@ public class PrincipalController {
     @FXML private TableView<Encargo> tblEncargos;
     @FXML private TableColumn<Encargo, String> colCodigo;
     @FXML private TableColumn<Encargo, String> colTipo;
+    @FXML private TableColumn<Encargo, String> colDescripcion;
     @FXML private TableColumn<Encargo, String> colCliente;
     @FXML private TableColumn<Encargo, String> colDetalle;
     @FXML private TableColumn<Encargo, Integer> colPostProceso;
@@ -70,6 +71,8 @@ public class PrincipalController {
     private void configurarColumnas() {
         colCodigo.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().getCodigo()));
         colTipo.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().getTipo().getEtiqueta()));
+        colDescripcion.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().getDescripcion()));
+        colDescripcion.setCellFactory(columna -> celdaConTooltip());
         colCliente.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().getCliente().toString()));
         colCliente.setCellFactory(columna -> celdaConTooltip());
         colDetalle.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().resumenDatosPropios()));
