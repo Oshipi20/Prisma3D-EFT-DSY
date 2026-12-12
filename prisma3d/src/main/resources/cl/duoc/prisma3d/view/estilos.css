@@ -1,0 +1,174 @@
+/* Hoja de estilos propia de Prisma3D (RF7). La usan las dos vistas y los cuadros de diálogo. */
+
+.root {
+    -fx-font-family: "Poppins", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 12.5px;
+    -color-fondo: #f5f3ff;
+    -color-oscuro: #1e1b4b;
+    -color-acento: #7c3aed;
+    -color-acento-oscuro: #5b21b6;
+    -color-borde: #ddd6fe;
+}
+
+.ventana {
+    -fx-background-color: -color-fondo;
+}
+
+/* ---- Textos ---- */
+.titulo {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-oscuro;
+}
+
+.subtitulo {
+    -fx-text-fill: #5f6c7b;
+}
+
+.seccion {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-acento-oscuro;
+    -fx-padding: 8 0 0 0;
+}
+
+.mensaje-error {
+    -fx-text-fill: #b42318;
+    -fx-font-weight: bold;
+}
+
+.mensaje-estado {
+    -fx-text-fill: #5f6c7b;
+}
+
+/* ---- Barra superior ---- */
+.barra-superior {
+    -fx-background-color: -color-oscuro;
+    -fx-padding: 14 20 14 20;
+}
+
+.barra-superior .titulo {
+    -fx-text-fill: white;
+}
+
+.barra-superior .subtitulo {
+    -fx-text-fill: #aeb8c4;
+}
+
+/* ---- Controles ---- */
+.text-field, .combo-box {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: -color-borde;
+    -fx-background-color: white;
+    -fx-padding: 5 8 5 8;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: -color-acento;
+}
+
+.text-field:disabled, .combo-box:disabled {
+    -fx-opacity: 0.55;
+}
+
+.button {
+    -fx-background-radius: 8;
+    -fx-padding: 8 18 8 18;
+    -fx-effect: dropshadow(gaussian, rgba(31,42,55,0.10), 4, 0, 0, 1);
+    -fx-cursor: hand;
+    -fx-background-color: white;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 6;
+}
+
+.boton-principal {
+    -fx-background-color: -color-acento;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-color: transparent;
+}
+
+.boton-principal:hover {
+    -fx-background-color: -color-acento-oscuro;
+}
+
+.boton-peligro {
+    -fx-text-fill: #b42318;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #fdecea;
+}
+
+/* ---- Tabla ---- */
+.table-view {
+    -fx-background-radius: 10;
+    -fx-fixed-cell-size: 34;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(31,42,55,0.08), 8, 0, 0, 2);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-padding: 6 0 6 0;
+    -fx-border-color: transparent transparent -color-acento transparent;
+    -fx-border-width: 0 0 2 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-alignment: CENTER-LEFT;
+    -fx-text-fill: #5f6c7b;
+    -fx-font-size: 11.5px;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #fff4ec;
+}
+
+.table-cell {
+    -fx-padding: 0 10 0 10;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-oscuro;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafb;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #fde3d3;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: -color-oscuro;
+}
+
+/* ---- Formulario con scroll: el panel no dibuja fondo ni borde propios ---- */
+.panel-formulario,
+.panel-formulario > .viewport {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.dialog-pane {
+    -fx-background-color: -color-fondo;
+}
