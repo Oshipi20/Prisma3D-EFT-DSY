@@ -277,7 +277,7 @@ public class FormularioEncargoController {
         TipoEncargo tipo = cmbTipo.getValue();
         if (tipo == null) {
             cmbTipo.requestFocus();
-            throw new IllegalArgumentException("Debe elegir el tipo de encargo.");
+            throw new IllegalArgumentException("Debe elegir el tipo de encargo");
         }
         String codigo = txtCodigo.getText();
         String descripcion = txtDescripcion.getText();
@@ -310,7 +310,7 @@ public class FormularioEncargoController {
         } catch (NumberFormatException e) {
             enfocar(campo);
             throw new IllegalArgumentException(
-                    "Debe ingresar " + nombreCampo + " como número entero, sin letras ni decimales.");
+                    "Debe ingresar " + nombreCampo + " como numero entero, sin letras ni decimales");
         }
     }
 

@@ -36,7 +36,7 @@ public class EncargoRepository {
         }
         if (encargoDao.buscarPorCodigo(encargo.getCodigo()).isPresent()) {
             throw new ReglaNegocioException("Ya existe un encargo con el código " + encargo.getCodigo()
-                    + ". Use otro código.");
+                    + ". Use otro código");
         }
         validarCapacidad(encargo);
         guardarCliente(encargo.getCliente(), clienteNuevo);
@@ -46,7 +46,7 @@ public class EncargoRepository {
     public void actualizar(Encargo encargo, boolean clienteNuevo) {
         Optional<Encargo> encontrado = encargoDao.buscarPorCodigo(encargo.getCodigo());
         if (!encontrado.isPresent()) {
-            throw new ReglaNegocioException("El encargo " + encargo.getCodigo() + " ya no existe.");
+            throw new ReglaNegocioException("El encargo " + encargo.getCodigo() + " ya no existe");
         }
         Encargo guardado = encontrado.get();
         if (guardado.getEstado() == EstadoEncargo.ultimo()) {
@@ -58,7 +58,7 @@ public class EncargoRepository {
 
     public void eliminar(String codigo) {
         if (!encargoDao.buscarPorCodigo(codigo).isPresent()) {
-            throw new ReglaNegocioException("El encargo " + codigo + " ya no existe.");
+            throw new ReglaNegocioException("El encargo " + codigo + " ya no existe");
         }
         encargoDao.eliminar(codigo);
     }
@@ -85,7 +85,7 @@ public class EncargoRepository {
             }
             clienteDao.insertar(cliente);
         } else if (!existe) {
-            throw new ReglaNegocioException("El cliente con RUT " + cliente.getRut() + " no está registrado.");
+            throw new ReglaNegocioException("El cliente con RUT " + cliente.getRut() + " no está registrado");
         }
     }
 }
