@@ -65,7 +65,7 @@
             <padding>
                 <Insets top="6" right="20" bottom="16" left="20"/>
             </padding>
-            <Button styleClass="boton-principal" onAction="#onNuevo" text="Nuevo encargo"/>
+            <Button styleClass="boton-principal" onAction="#onNuevo" text="Agregar encargo"/>
             <Button onAction="#onEditar" text="Editar"/>
             <Button styleClass="boton-peligro" onAction="#onEliminar" text="Eliminar"/>
             <Region HBox.hgrow="ALWAYS"/>

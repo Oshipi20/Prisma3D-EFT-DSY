@@ -13,8 +13,7 @@
 <?import javafx.scene.layout.VBox?>
 
 <!-- Vista secundaria: formulario para registrar o editar un encargo (RF1, RF4, RF6). -->
-<!-- Los campos van dentro de un ScrollPane: en pantallas pequeñas (por ejemplo 1366x768) el formulario
-     no cabe completo, y así el mensaje de error y los botones Guardar / Cancelar quedan siempre visibles. -->
+<!-- El mensaje de error y los botones Guardar / Cancelar quedan siempre visibles. -->
 <VBox styleClass="ventana" stylesheets="@estilos.css" prefWidth="540.0"
       xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="cl.duoc.prisma3d.controller.FormularioEncargoController">
