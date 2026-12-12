@@ -81,7 +81,7 @@ public class EncargoRepository {
         if (clienteNuevo) {
             if (existe) {
                 throw new ReglaNegocioException("Ya existe un cliente con el RUT " + cliente.getRut()
-                        + ". Selecciónelo de la lista.");
+                        + ". Selecciónelo de la lista");
             }
             clienteDao.insertar(cliente);
         } else if (!existe) {
