@@ -79,7 +79,7 @@ public class FormularioEncargoController {
         } else {
             lblTitulo.setText("Nuevo encargo");
             cmbEstado.setValue(EstadoEncargo.inicial());
-            cmbEstado.setDisable(true);
+            cmbEstado.setDisable(true); /**UN ESTADO SIEMPRE PARTE EN RECIBIDO*/
         }
 
         Platform.runLater(() -> {
@@ -236,7 +236,7 @@ public class FormularioEncargoController {
     }
 
     @FXML
-    private void onGuardar() {
+    private void onGuardar() { /**El controlador arma, llama al repositorio y muestra el error si hay*/
         lblMensaje.setText("");
         try {
             Cliente cliente = obtenerCliente();

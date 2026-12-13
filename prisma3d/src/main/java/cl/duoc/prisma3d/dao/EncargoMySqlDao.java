@@ -20,7 +20,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
-
+/** Implementa el EncargoDao con SQL. Es una capa que habla con él también*/
 public class EncargoMySqlDao implements EncargoDao {
 
     private static final String SQL_SELECT_BASE =
@@ -37,7 +37,7 @@ public class EncargoMySqlDao implements EncargoDao {
             "UPDATE encargo SET descripcion = ?, cantidad_piezas = ?, estado = ?, rut_cliente = ?, "
                     + "fdm_material = ?, fdm_gramos = ?, resina_tipo = ?, resina_volumen_ml = ?, "
                     + "laser_material = ?, laser_minutos = ? WHERE codigo = ?";
-    private static final String SQL_ELIMINAR = "DELETE FROM encargo WHERE codigo = ?";
+    private static final String SQL_ELIMINAR = "DELETE FROM encargo WHERE codigo = ?"; /**El ? es un parámetro*/
     private static final String SQL_CONTAR_ACTIVOS =
             "SELECT COUNT(*) FROM encargo WHERE tipo = ? AND estado <> ? AND codigo <> ?";
 
@@ -72,7 +72,7 @@ public class EncargoMySqlDao implements EncargoDao {
             throw new PersistenciaException("No se pudo buscar el encargo en la base de datos.", e);
         }
     }
-
+    /**Se guarda el encargo SQL y se va a PhP*/
     @Override
     public void insertar(Encargo encargo) {
         try (Connection con = ConexionBD.obtener();
@@ -105,7 +105,7 @@ public class EncargoMySqlDao implements EncargoDao {
             throw new PersistenciaException("No se pudo actualizar el encargo en la base de datos.", e);
         }
     }
-
+    /**El DAO borra registros*/
     @Override
     public void eliminar(String codigo) {
         try (Connection con = ConexionBD.obtener();

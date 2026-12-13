@@ -1,5 +1,5 @@
 package cl.duoc.prisma3d.model;
-
+/** Enum: Recibido, producción, terminado, retirado*/
 public enum EstadoEncargo {
 
     RECIBIDO("Recibido"),

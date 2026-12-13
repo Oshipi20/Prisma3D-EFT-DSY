@@ -10,12 +10,12 @@ import cl.duoc.prisma3d.model.TipoEncargo;
 
 import java.util.List;
 import java.util.Optional;
-
+/**Aplica las reglas de negocio y llama a DAO*/
 public class EncargoRepository {
 
     private final EncargoDao encargoDao;
     private final ClienteDao clienteDao;
-
+    /**Recibe los DAO por el constructor*/
     public EncargoRepository(EncargoDao encargoDao, ClienteDao clienteDao) {
         this.encargoDao = encargoDao;
         this.clienteDao = clienteDao;
@@ -29,7 +29,7 @@ public class EncargoRepository {
         return clienteDao.listar();
     }
 
-    public void registrar(Encargo encargo, boolean clienteNuevo) {
+    public void registrar(Encargo encargo, boolean clienteNuevo) { /**Son reglas antes de guardar, si falla manda a Exception*/
         if (encargo.getEstado() != EstadoEncargo.inicial()) {
             throw new ReglaNegocioException("Un encargo nuevo debe registrarse en estado "
                     + EstadoEncargo.inicial().getEtiqueta() + ".");
@@ -55,14 +55,14 @@ public class EncargoRepository {
         guardarCliente(encargo.getCliente(), clienteNuevo);
         encargoDao.actualizar(encargo);
     }
-
+    /**Elimina, revisa que exista y llama al DAO*/
     public void eliminar(String codigo) {
         if (!encargoDao.buscarPorCodigo(codigo).isPresent()) {
             throw new ReglaNegocioException("El encargo " + codigo + " ya no existe");
         }
         encargoDao.eliminar(codigo);
     }
-
+    /**Regla R3: Los retirados no cuentan (regla capacidad por tipo)*/
     private void validarCapacidad(Encargo encargo) {
         if (encargo.getEstado() == EstadoEncargo.ultimo()) {
             return;

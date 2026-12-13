@@ -2,11 +2,11 @@ package cl.duoc.prisma3d.model;
 
 import java.util.List;
 
-// Superclase abstracta que encapsula los datos comunes de un encargo y exige implementar su calculo de valor
+// Clase ABSTRACTA: lo común a todos
 public abstract class Encargo {
 
     public static final int CANTIDAD_MIN = 1;
-    public static final int CANTIDAD_MAX = 100; // reglas generales
+    public static final int CANTIDAD_MAX = 100; // CONSTANTE: el valor está en un solo lugar
     public static final int DESCRIPCION_MAX = 80;
 
     private final TipoEncargo tipo;
@@ -26,11 +26,11 @@ public abstract class Encargo {
         setCliente(cliente);
     }
 
-    public abstract int calcularValor();
+    public abstract int calcularValor(); //Metodo Abtracto: Sobreescribe
 
     public abstract String resumenDatosPropios();
 
-    private String validarCodigo(TipoEncargo tipo, String codigo) {
+    private String validarCodigo(TipoEncargo tipo, String codigo) { // Lanza IllegalArgumentException.
         if (codigo == null || codigo.trim().isEmpty()) {
             throw new IllegalArgumentException("El código del encargo no puede estar vacío.");
         }

@@ -24,7 +24,7 @@ public class EncargoLaser extends Encargo {
         setMinutosCorte(minutosCorte);
     }
 
-    @Override
+    @Override /** Sobreescribe con su formula*/
     public int calcularValor() {
         int porPieza = COSTO_BASE + COSTO_POR_MINUTO * minutosCorte;
         if (material.equals("Acrílico")) {

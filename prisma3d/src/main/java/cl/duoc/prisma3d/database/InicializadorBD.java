@@ -10,7 +10,7 @@ import java.nio.charset.StandardCharsets;
 import java.sql.Connection;
 import java.sql.SQLException;
 import java.sql.Statement;
-
+/**Al abrir la aplicación crea las tablas a partir de schema*/
 public class InicializadorBD {
 
     public static void crearTablas() {

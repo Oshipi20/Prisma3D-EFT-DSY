@@ -26,7 +26,7 @@ public class EncargoResina extends Encargo implements PostProcesable {
         setVolumenMl(volumenMl);
     }
 
-    @Override
+    @Override /** Sobreescribe con su formula*/
     public int calcularValor() {
         int porPieza = COSTO_BASE + COSTO_POR_ML * volumenMl;
         if (!tipoResina.equals("Estándar")) {

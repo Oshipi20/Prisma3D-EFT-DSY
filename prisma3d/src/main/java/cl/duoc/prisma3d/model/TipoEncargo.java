@@ -1,5 +1,5 @@
 package cl.duoc.prisma3d.model;
-
+/** Lista cerrada de valores*/
 public enum TipoEncargo {
 
     FDM("Impresión FDM", "FDM", 15),

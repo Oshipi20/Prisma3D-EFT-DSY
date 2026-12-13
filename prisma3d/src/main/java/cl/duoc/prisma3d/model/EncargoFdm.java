@@ -3,7 +3,7 @@ package cl.duoc.prisma3d.model;
 import java.util.Arrays;
 import java.util.List;
 
-/** Subclase de encargo para impresión FDM y que hereda atributos con super(), implementa PostProcesable y sobrescribe calcularValor()*/
+/** Subclase que hereda encargo*/
 public class EncargoFdm extends Encargo implements PostProcesable {
 
     public static final List<String> MATERIALES = Arrays.asList("PLA", "PETG", "ABS", "TPU");
@@ -25,7 +25,7 @@ public class EncargoFdm extends Encargo implements PostProcesable {
         setGramos(gramos);
     }
 
-    @Override
+    @Override /** Sobreescribe con su formula*/
     public int calcularValor() {
         int porPieza = COSTO_BASE + COSTO_POR_GRAMO * gramos;
         if (material.equals("ABS") || material.equals("TPU")) {
