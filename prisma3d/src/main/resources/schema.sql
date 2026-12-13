@@ -8,12 +8,12 @@ CREATE TABLE IF NOT EXISTS cliente (
 
 -- Elemento
 CREATE TABLE IF NOT EXISTS encargo (
-    codigo            VARCHAR(8)  NOT NULL,   -- C5: identificador único, ej. FDM-0001
+    codigo            VARCHAR(8)  NOT NULL,   -- C5 identificador para un FDM-0001
     tipo              VARCHAR(10) NOT NULL,   -- FDM, RESINA o LASER
     descripcion       VARCHAR(80) NOT NULL,
     cantidad_piezas   INT         NOT NULL,
-    estado            VARCHAR(15) NOT NULL,   -- C6: lista cerrada con orden
-    rut_cliente       VARCHAR(10) NOT NULL,   -- C4: llave foránea al cliente
+    estado            VARCHAR(15) NOT NULL,   -- C6 lista cerrada con orden
+    rut_cliente       VARCHAR(10) NOT NULL,   -- C4 llave foránea al cliente
     fdm_material      VARCHAR(10) NULL,
     fdm_gramos        INT         NULL,
     resina_tipo       VARCHAR(15) NULL,

@@ -24,14 +24,14 @@ public class InicializadorBD {
                 }
             }
         } catch (SQLException e) {
-            throw new PersistenciaException("No se pudo preparar la base de datos.", e);
+            throw new PersistenciaException("No se pudo preparar la base de datos", e);
         }
     }
 
     private static String leerScript() {
         InputStream entrada = InicializadorBD.class.getResourceAsStream("/schema.sql");
         if (entrada == null) {
-            throw new PersistenciaException("No se encontró schema.sql.", null);
+            throw new PersistenciaException("No se encontró schema.sql", null);
         }
 
         StringBuilder limpio = new StringBuilder();
@@ -45,7 +45,7 @@ public class InicializadorBD {
                 limpio.append(linea).append('\n');
             }
         } catch (IOException e) {
-            throw new PersistenciaException("No se pudo leer schema.sql.", e);
+            throw new PersistenciaException("No se pudo leer schema.sql", e);
         }
         return limpio.toString();
     }

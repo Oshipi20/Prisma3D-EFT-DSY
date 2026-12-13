@@ -2,7 +2,7 @@ package cl.duoc.prisma3d.excepcion;
 
 /**
  * Envuelve los errores de base de datos (SQLException) para que las capas de arriba
- * no dependan de JDBC. Es RuntimeException para no obligar a declarar throws en todo el codigo*/
+ * no dependan de JDBC*/
 public class PersistenciaException extends RuntimeException {
 
     public PersistenciaException(String mensaje, Throwable causa) {
