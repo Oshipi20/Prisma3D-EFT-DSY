@@ -26,7 +26,7 @@ public abstract class Encargo {
         setCliente(cliente);
     }
 
-    public abstract int calcularValor(); //Metodo Abtracto: Sobreescribe
+    public abstract int calcularValor(); //Metodo Abtracto: Sobreescribe y no se puede instanciar - tipo concreto
 
     public abstract String resumenDatosPropios();
 

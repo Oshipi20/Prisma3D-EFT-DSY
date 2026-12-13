@@ -2,7 +2,7 @@ package cl.duoc.prisma3d.model;
 /** Lista cerrada de valores*/
 public enum TipoEncargo {
 
-    FDM("Impresión FDM", "FDM", 15),
+    FDM("Impresión FDM", "FDM", 15), /** Valor permitido*/
     RESINA("Impresión en resina", "RES", 6),
     LASER("Corte láser", "LAS", 10);
 

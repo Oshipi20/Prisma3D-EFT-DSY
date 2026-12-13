@@ -23,7 +23,7 @@ public class EncargoLaser extends Encargo {
         setMaterial(material);
         setMinutosCorte(minutosCorte);
     }
-
+    /** Interfaz y lista van con encargo*/
     @Override /** Sobreescribe con su formula*/
     public int calcularValor() {
         int porPieza = COSTO_BASE + COSTO_POR_MINUTO * minutosCorte;

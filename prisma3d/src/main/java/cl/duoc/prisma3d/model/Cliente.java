@@ -3,7 +3,7 @@ package cl.duoc.prisma3d.model;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.regex.Pattern;
-/** Validar el rut y el telefono*/
+/** Validar el rut y el telefono. Este no HEREDA*/
 public class Cliente {
 
     private static final Pattern FORMATO_RUT = Pattern.compile("\\d{7,8}-[\\dK]");
